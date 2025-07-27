@@ -314,8 +314,7 @@ temp_points = [(0, 14), (8, 18), (12, 30), (18, 22), (24, 14)]
 cd Publishers/SenseClima
 python senseclima_simulator.py --ambiente externo --boards 01,02
 
-# Configurar intervalo
-mosquitto_pub -h 131.255.82.115 -t "hana/externo/senseclima/01/interval" -m "5"
+
 ```
 
 ### ❄️ AirControl Simulator

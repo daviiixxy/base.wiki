@@ -58,81 +58,41 @@ O **CoreHub** é um sistema central de automação inteligente baseado no **iMCP
 
 ---
 
-## 🚀 Início Rápido
 
-### 📋 Pré-requisitos
+## 📚 Documentação Completa
 
-- **iMCP**: HTNB32L com módulo NB-IoT integrado (plataforma de estudo)
-- **SIM Card**: Chip NB-IoT ativo
-- **Rede**: Cobertura celular na banda 28
-- **MQTT Broker**: Servidor MQTT configurado
-
-### ⚙️ Configuração
-
-```bash
-# Clone o repositório
-git clone https://github.com/seu-usuario/corehub.git
-cd corehub/firmware
-
-# Compile o projeto
-make -j4 gccall TARGET=qcx212_0h00 V=0 PROJECT=Core_Hub
-
-# Flash no dispositivo
-# (Instruções específicas do hardware)
-```
-
-### 🔧 Configuração MQTT
-
-```c
-// Configurações no CoreHub_Config.h
-#define HT_COREHUB_MQTT_BROKER "131.255.82.115"
-#define HT_COREHUB_MQTT_PORT 1883
-#define HT_COREHUB_MQTT_CLIENT_ID "corehub01"
-```
-
----
-
-## 📚 Documentação
-
-### 📖 Guias Principais
+### 🚀 Quick Start - Início Rápido
 
 - **[🏗️ Arquitetura](Architecture)** - Visão geral da arquitetura do sistema
 - **[🔄 Fluxogramas](Flowcharts)** - Diagramas de fluxo e estados
 - **[⚙️ Configuração](Configuration)** - Guia de configuração detalhado
-- **[🔧 Hardware Setup](Hardware-Setup)** - Configuração do hardware e componentes
+- **[🚀 Guia de Uso](Usage-Guide)** - Como usar, build, run e testar com simuladores 
 
-### 📋 Especificações
+### 📋 Especificações Técnicas
 
-- **[📊 Especificações Técnicas](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/SPECIFICATIONS.md)** - Requisitos e especificações
-- **[📈 Performance](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/DIAGRAMS.md)** - Diagramas e métricas
-- **[🔒 Segurança](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/COREHUB_CODE_EXPLANATION.md)** - Explicação do código
+- **[📊 Especificações Técnicas](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/SPECIFICATIONS.md)** - Requisitos funcionais, hardware e protocolos
+- **[📈 Performance](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/DIAGRAMS.md)** - Diagramas e métricas de performance
+
 
 ### 💻 Desenvolvimento
 
-- **[👨‍💻 Guia do Desenvolvedor](https://github.com/daviiixxy/base/blob/dev/README.md)** - Como contribuir
-- **[🧪 Testes](https://github.com/daviiixxy/base/tree/dev/Software/Testing/Publishers)** - Estratégias de teste
-- **[📝 Logs](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/README.md)** - Sistema de logs e debug
+- **[🔧 Explicação do Código](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/COREHUB_CODE_EXPLANATION.md)** - Estrutura de dados, estados da FSM, inicialização
+
+
+### 🧪 Simuladores
+
+- **[🤖 SmartDoor Simulator](https://github.com/daviiixxy/base/blob/dev/Software/Testing/Publishers/SmartDoor/README.md)** - Simulação de porta (OPEN/CLOSED) e luz (ON/OFF), recepção de comandos de buzzer
+- **[🌡️ SenseClima Simulator](https://github.com/daviiixxy/base/blob/dev/Software/Testing/Publishers/SenseClima/README.md)** - Simulação de temperatura e umidade com curva diária realista (14°C - 30°C)
+- **[❄️ AirControl Simulator](https://github.com/daviiixxy/base/blob/dev/Software/Testing/Publishers/AirControl/README.md)** - Controle de power (ON/OFF) e temperatura (16-32°C), múltiplos equipamentos
+
+### 🔗 Recursos Externos
+
+- **[📚 Documentação Técnica HTNB32L](https://github.com/htmicron/HTNB32L-XXX-SDK/tree/main)** - SDK e documentação oficial do microcontrolador
 
 ---
 
-## 🎯 Casos de Uso
 
-### 🏠 Automação Residencial
-- **Controle de Temperatura**: AC automático baseado em sensores
-- **Segurança**: Alarme inteligente com timer
-- **Eficiência Energética**: Desligamento automático quando ambiente vazio
 
-### 🏢 Automação Comercial
-- **Multi-Ambiente**: Controle simultâneo de múltiplas salas
-- **Monitoramento**: Status em tempo real via MQTT
-- **Escalabilidade**: Fácil adição de novos ambientes
-
-### 🏭 IoT Industrial
-- **Conectividade Robusta**: NB-IoT para ambientes industriais
-- **Sistema Confiável**: Watchdog e recuperação automática
-- **Baixo Consumo**: Otimizado para operação contínua
-
----
 
 ## 🔧 Tecnologias Utilizadas
 
@@ -157,44 +117,17 @@ make -j4 gccall TARGET=qcx212_0h00 V=0 PROJECT=Core_Hub
 - 🔄 **Documentation**: Em constante melhoria
 - 🔄 **Testing**: Testes automatizados em desenvolvimento
 
----
-
-## 🤝 Contribuição
-
-Contribuições são bem-vindas! Por favor, leia nosso [README Principal](https://github.com/daviiixxy/base/blob/dev/README.md) antes de submeter pull requests.
-
-### 📝 Como Contribuir
-
-1. **Fork** o projeto
-2. **Crie** uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. **Commit** suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. **Push** para a branch (`git push origin feature/AmazingFeature`)
-5. **Abra** um Pull Request
 
 ---
 
-## 📄 Licença
-
-Este projeto está licenciado sob a Licença Apache-2.0 - veja o arquivo [LICENSE](https://github.com/daviiixxy/base/blob/dev/LICENSE) para detalhes.
-
----
-
-## 📞 Suporte
-
-- **📧 Email**: suporte@corehub.com
-- **💬 Issues**: [GitHub Issues](https://github.com/daviiixxy/base/issues)
-- **📖 Wiki**: Esta documentação
-- **🔧 Discord**: [Servidor da Comunidade](https://discord.gg/corehub)
-
----
 
 ## 🙏 Agradecimentos
 
-- **HTNB32L Team** - Hardware e SDK
 - **FreeRTOS Community** - Sistema operacional
 - **MQTT Community** - Protocolo de comunicação
 
-- **Contribuidores** - Todos que ajudaram no projeto
+- **Contribuidores** - George, Paulo
+- **Orientadores** - Rafael, Wesley, Manoel
 
 ---
 
