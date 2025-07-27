@@ -4,25 +4,25 @@
 
 ## 📚 Documentação do Firmware
 
-### 📖 [ Firmware](../Docs/Firmware/README.md)
+### 📖 [README Principal](https://github.com/daviiixxy/base/blob/dev/README.md)
 - Visão geral do sistema
 - Arquitetura completa
 - Fluxogramas principais
 - Componentes e protocolos
 
-### 📋 [Especificações Técnicas](../Docs/Firmware/SPECIFICATIONS.md)
+### 📋 [Especificações Técnicas](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/SPECIFICATIONS.md)
 - Requisitos funcionais
 - Especificações de hardware
 - Estrutura de arquivos
 - Protocolos de comunicação
 
-### 🔧 [Explicação do Código](../Docs/Firmware/COREHUB_CODE_EXPLANATION.md)
+### 🔧 [Explicação do Código](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/COREHUB_CODE_EXPLANATION.md)
 - Estrutura de dados
 - Estados da FSM
 - Inicialização do sistema
 - Sistema de watchdog
 
-### 📊 [Diagramas Técnicos](../Docs/Firmware/DIAGRAMS.md)
+### 📊 [Diagramas Técnicos](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/DIAGRAMS.md)
 - Diagramas de sequência
 - Arquitetura detalhada
 - Estados da FSM
@@ -44,19 +44,19 @@
 
 ## 🧪 Testes e Simuladores
 
-### 🤖 [SmartDoor Simulator](../Software/Testing/Publishers/SmartDoor/README.md)
+### 🤖 [SmartDoor Simulator](https://github.com/daviiixxy/base/blob/dev/Software/Testing/Publishers/SmartDoor/README.md)
 - Simulação de porta (OPEN/CLOSED)
 - Simulação de luz (ON/OFF)
 - Recepção de comandos de buzzer
 - Intervalos realistas (2-10 min porta, 30-90 min luz)
 
-### 🌡️ [SenseClima Simulator](../Software/Testing/Publishers/SenseClima/README.md)
+### 🌡️ [SenseClima Simulator](https://github.com/daviiixxy/base/blob/dev/Software/Testing/Publishers/SenseClima/README.md)
 - Simulação de temperatura e umidade
 - Curva diária realista (14°C - 30°C)
 - Múltiplas placas por ambiente
 - Configuração remota de intervalo
 
-### ❄️ [AirControl Simulator](../Software/Testing/Publishers/AirControl/README.md)
+### ❄️ [AirControl Simulator](https://github.com/daviiixxy/base/blob/dev/Software/Testing/Publishers/AirControl/README.md)
 - Controle de power (ON/OFF)
 - Controle de temperatura (16-32°C)
 - Múltiplos equipamentos
@@ -71,17 +71,17 @@
 
 ## 🚀 Quick Start
 
-1. **[README do Firmware](../Docs/Firmware/README.md)** - Visão geral completa
-2. **[Especificações Técnicas](../Docs/Firmware/SPECIFICATIONS.md)** - Requisitos e hardware
+1. **[README do Firmware](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/README.md)** - Visão geral completa
+2. **[Especificações Técnicas](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/SPECIFICATIONS.md)** - Requisitos e hardware
 3. **[Configuração](Configuration)** - Configure o iMCP HTNB32L
-4. **[Explicação do Código](../Docs/Firmware/COREHUB_CODE_EXPLANATION.md)** - Entenda o código
-5. **[Diagramas Técnicos](../Docs/Firmware/DIAGRAMS.md)** - Visualize a arquitetura
+4. **[Explicação do Código](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/COREHUB_CODE_EXPLANATION.md)** - Entenda o código
+5. **[Diagramas Técnicos](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/DIAGRAMS.md)** - Visualize a arquitetura
 6. **[Testes e Simuladores](#🧪-testes-e-simuladores)** - Execute os simuladores
 
 ---
 
 ## 📞 Suporte
 
-- **Issues**: [GitHub Issues](https://github.com/seu-usuario/corehub/issues)
-- **Documentação**: [Docs/Firmware/](../Docs/Firmware/)
+- **Issues**: [GitHub Issues](https://github.com/daviiixxy/base/issues)
+- **Documentação**: [Docs/Firmware/](https://github.com/daviiixxy/base/tree/dev/Docs/Firmware)
 - **Wiki**: Esta documentação 

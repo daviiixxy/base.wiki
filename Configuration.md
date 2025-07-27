@@ -363,37 +363,8 @@ AT+CSQ             # Verificar qualidade do sinal
 AT+CGPADDR         # Verificar IP obtido
 ```
 
-#### 📨 Teste MQTT
 
-```bash
-# Testar conexão MQTT
-mosquitto_pub -h 131.255.82.115 -t "hana/externo/test" -m "teste"
-mosquitto_sub -h 131.255.82.115 -t "hana/externo/test"
-```
 
-#### 🔧 Teste do Sistema
-
-```c
-// Teste de funcionalidade básica
-void test_basic_functionality(void) {
-    // Teste de temperatura
-    printf("Testando controle de temperatura...\n");
-    
-    // Simular temperatura alta
-    buffered_temp[0] = 26.0f;
-    new_temp_data[0] = 1;
-    
-    // Executar FSM
-    HT_CoreHub_StateMachine(0);
-    
-    // Verificar se AC foi ligado
-    if (corehub_data[0].ac_state == 1) {
-        printf("✅ Teste de temperatura: OK\n");
-    } else {
-        printf("❌ Teste de temperatura: FALHOU\n");
-    }
-}
-```
 
 ---
 
