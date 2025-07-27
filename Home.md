@@ -96,23 +96,22 @@ make -j4 gccall TARGET=qcx212_0h00 V=0 PROJECT=Core_Hub
 
 ### 📖 Guias Principais
 
-- **[🏗️ Arquitetura](Architecture.md)** - Visão geral da arquitetura do sistema
-- **[🔄 Fluxogramas](Flowcharts.md)** - Diagramas de fluxo e estados
-- **[⚙️ Configuração](Configuration.md)** - Guia de configuração detalhado
-- **[🔧 API](API.md)** - Documentação da API e funções
-- **[🐛 Troubleshooting](Troubleshooting.md)** - Solução de problemas
+- **[🏗️ Arquitetura](Architecture)** - Visão geral da arquitetura do sistema
+- **[🔄 Fluxogramas](Flowcharts)** - Diagramas de fluxo e estados
+- **[⚙️ Configuração](Configuration)** - Guia de configuração detalhado
+- **[🔧 Hardware Setup](Hardware-Setup)** - Configuração do hardware e componentes
 
 ### 📋 Especificações
 
-- **[📊 Especificações Técnicas](Specifications.md)** - Requisitos e especificações
-- **[📈 Performance](Performance.md)** - Métricas e otimizações
-- **[🔒 Segurança](Security.md)** - Considerações de segurança
+- **[📊 Especificações Técnicas](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/SPECIFICATIONS.md)** - Requisitos e especificações
+- **[📈 Performance](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/DIAGRAMS.md)** - Diagramas e métricas
+- **[🔒 Segurança](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/COREHUB_CODE_EXPLANATION.md)** - Explicação do código
 
 ### 💻 Desenvolvimento
 
-- **[👨‍💻 Guia do Desenvolvedor](Developer-Guide.md)** - Como contribuir
-- **[🧪 Testes](Testing.md)** - Estratégias de teste
-- **[📝 Logs](Logging.md)** - Sistema de logs e debug
+- **[👨‍💻 Guia do Desenvolvedor](https://github.com/daviiixxy/base/blob/dev/README.md)** - Como contribuir
+- **[🧪 Testes](https://github.com/daviiixxy/base/tree/dev/Software/Testing/Publishers)** - Estratégias de teste
+- **[📝 Logs](https://github.com/daviiixxy/base/blob/dev/Docs/Firmware/README.md)** - Sistema de logs e debug
 
 ---
 
@@ -162,7 +161,7 @@ make -j4 gccall TARGET=qcx212_0h00 V=0 PROJECT=Core_Hub
 
 ## 🤝 Contribuição
 
-Contribuições são bem-vindas! Por favor, leia nosso [Guia de Contribuição](Contributing.md) antes de submeter pull requests.
+Contribuições são bem-vindas! Por favor, leia nosso [README Principal](https://github.com/daviiixxy/base/blob/dev/README.md) antes de submeter pull requests.
 
 ### 📝 Como Contribuir
 
@@ -176,14 +175,14 @@ Contribuições são bem-vindas! Por favor, leia nosso [Guia de Contribuição](
 
 ## 📄 Licença
 
-Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
+Este projeto está licenciado sob a Licença Apache-2.0 - veja o arquivo [LICENSE](https://github.com/daviiixxy/base/blob/dev/LICENSE) para detalhes.
 
 ---
 
 ## 📞 Suporte
 
 - **📧 Email**: suporte@corehub.com
-- **💬 Issues**: [GitHub Issues](https://github.com/seu-usuario/corehub/issues)
+- **💬 Issues**: [GitHub Issues](https://github.com/daviiixxy/base/issues)
 - **📖 Wiki**: Esta documentação
 - **🔧 Discord**: [Servidor da Comunidade](https://discord.gg/corehub)
 
@@ -204,8 +203,8 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 **CoreHub** - Sistema de Automação Inteligente  
 **Plataforma iMCP HTNB32L com NB-IoT**
 
-[![GitHub stars](https://img.shields.io/github/stars/seu-usuario/corehub?style=social)](https://github.com/seu-usuario/corehub)
-[![GitHub forks](https://img.shields.io/github/forks/seu-usuario/corehub?style=social)](https://github.com/seu-usuario/corehub)
-[![GitHub issues](https://img.shields.io/github/issues/seu-usuario/corehub)](https://github.com/seu-usuario/corehub/issues)
+[![GitHub stars](https://img.shields.io/github/stars/daviiixxy/base?style=social)](https://github.com/daviiixxy/base)
+[![GitHub forks](https://img.shields.io/github/forks/daviiixxy/base?style=social)](https://github.com/daviiixxy/base)
+[![GitHub issues](https://img.shields.io/github/issues/daviiixxy/base)](https://github.com/daviiixxy/base/issues)
 
 </div> 
