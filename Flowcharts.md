@@ -7,14 +7,14 @@
 
 ## 📋 Índice
 
-1. [Máquina de Estados Principal](#máquina-de-estados-principal)
-2. [Fluxo de Inicialização](#fluxo-de-inicialização)
-3. [Fluxo de Processamento MQTT](#fluxo-de-processamento-mqtt)
-4. [Fluxo de Controle de Temperatura](#fluxo-de-controle-de-temperatura)
-5. [Fluxo de Alarme](#fluxo-de-alarme)
-6. [Fluxo de Reconexão](#fluxo-de-reconexão)
-7. [Fluxo de Watchdog](#fluxo-de-watchdog)
-8. [Casos de Uso](#casos-de-uso)
+1. [Máquina de Estados Principal](#-máquina-de-estados-principal)
+2. [Fluxo de Inicialização](#-fluxo-de-inicialização)
+3. [Fluxo de Processamento MQTT](#-fluxo-de-processamento-mqtt)
+4. [Fluxo de Controle de Temperatura](#-fluxo-de-controle-de-temperatura)
+5. [Fluxo de Alarme](#-fluxo-de-alarme)
+6. [Fluxo de Reconexão](#-fluxo-de-reconexão)
+7. [Fluxo de Watchdog](#-fluxo-de-watchdog)
+8. [Casos de Uso](#-casos-de-uso)
 
 ---
 

@@ -7,12 +7,12 @@
 
 ## 📋 Índice
 
-1. [Circuito do CoreHub](#circuito-do-corehub)
-2. [Componentes do Sistema](#componentes-do-sistema)
-3. [Configuração Física](#configuração-física)
-4. [Simuladores de Teste](#simuladores-de-teste)
-5. [Logs de Operação](#logs-de-operação)
-6. [Troubleshooting](#troubleshooting)
+1. [Circuito do CoreHub](#-circuito-do-corehub)
+2. [Componentes do Sistema](#-componentes-do-sistema)
+3. [Configuração Física](#-configuração-física)
+4. [Simuladores de Teste](#-simuladores-de-teste)
+5. [Logs de Operação](#-logs-de-operação)
+6. [Troubleshooting](#-troubleshooting)
 
 ---
 
@@ -24,7 +24,7 @@ O CoreHub utiliza um **KIT-HANA 07** como base de desenvolvimento, contendo:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    KIT-HANA 07                              │
+│                       KIT-HANA                              │
 ├─────────────────────────────────────────────────────────────┤
 │  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐          │
 │  │  Breadboard │  │   iMCP      │  │   USB-Serial│          │
@@ -105,11 +105,11 @@ APN: iot.datatem.com.br
 │                                                             │
 │  +3.3V ────[10kΩ]─── GPIO1 ────[BOOT]─── GND                │
 │                    │         │                              │
-│                    │    [Capacitor]                         │
+│                    │         │                              │
 │                    │         │                              │
 │  +3.3V ────[10kΩ]─── RST ────[RESET]─── GND                 │
 │                    │         │                              │
-│                    │    [Capacitor]                         │
+│                    │         │                              │
 │                    │         │                              │
 │  HTNB32L-XXX       │         │                              │
 │  ┌─────────────┐   │         │                              │
@@ -226,28 +226,35 @@ APN: iot.datatem.com.br
 ### 📁 Estrutura do Projeto
 
 ```
-Firmware/
-├── Applications/
-│   └── Core_Hub/                 # Aplicação principal do CoreHub
-│       ├── Inc/                  # Headers
-│       ├── Src/                  # Código fonte
-│       └── Makefile              # Compilação
-├── Publishers/
-│   ├── SmartDoor/
-│   │   ├── smartdoor_simulator.py    # Simulador de porta/luz
-│   │   ├── requirements.txt          # Dependências Python
-│   │   └── README.md                 # Documentação
-│   ├── SenseClima/
-│   │   ├── senseclima_simulator.py   # Simulador de sensores
-│   │   ├── requirements.txt          # Dependências Python
-│   │   └── README.md                 # Documentação
-│   ├── AirControl/
-│   │   ├── aircontrol_simulator.py   # Simulador de ar condicionado
-│   │   ├── requirements.txt          # Dependências Python
-│   │   └── README.md                 # Documentação
-│   └── CoreHub/
-│       └── .gitkeep                  # Pasta reservada
-└── SDK/                          # SDK do iMCP HTNB32L
+base/
+├── Docs/                          # Documentação do projeto
+├── Firmware/                      # Código do firmware
+│   ├── Applications/
+│   │   └── Core_Hub/             # Aplicação principal do CoreHub
+│   │       ├── Inc/              # Headers
+│   │       ├── Src/              # Código fonte
+│   │       └── Makefile          # Compilação
+│   └── SDK/                      # SDK do iMCP HTNB32L
+├── Software/
+│   └── Testing/
+│       └── Publishers/           # Simuladores de teste
+│           ├── SmartDoor/
+│           │   ├── smartdoor_simulator.py    # Simulador de porta/luz
+│           │   ├── requirements.txt          # Dependências Python
+│           │   └── README.md                 # Documentação
+│           ├── SenseClima/
+│           │   ├── senseclima_simulator.py   # Simulador de sensores
+│           │   ├── requirements.txt          # Dependências Python
+│           │   └── README.md                 # Documentação
+│           └── AirControl/
+│               ├── aircontrol_simulator.py   # Simulador de ar condicionado
+│               ├── requirements.txt          # Dependências Python
+│               └── README.md                 # Documentação
+├── .gitignore                    # Arquivos ignorados pelo Git
+├── .python-version               # Versão do Python
+├── LICENSE                       # Licença Apache-2.0
+├── Makefile                      # Makefile principal
+└── README.md                     # Documentação principal
 ```
 
 ### 🤖 SmartDoor Simulator
@@ -278,7 +285,7 @@ LIGHT_INTERVAL_MAX = 5400 # 90 minutos
 #### **Uso**
 ```bash
 # Executar simulador
-cd Publishers/SmartDoor
+cd Software/Testing/Publishers/SmartDoor
 python smartdoor_simulator.py --ambiente externo
 
 # Múltiplos ambientes
@@ -311,8 +318,8 @@ temp_points = [(0, 14), (8, 18), (12, 30), (18, 22), (24, 14)]
 #### **Uso**
 ```bash
 # Executar simulador
-cd Publishers/SenseClima
-python senseclima_simulator.py --ambiente externo --boards 01,02
+cd Software/Testing/Publishers/SenseClima
+python senseclima_simulator.py --ambiente externo --boards 01 02
 
 
 ```
@@ -345,8 +352,8 @@ ac_units_state = {
 #### **Uso**
 ```bash
 # Executar simulador
-cd Publishers/AirControl
-python aircontrol_simulator.py --ambiente externo --equipamentos 01,02
+cd Software/Testing/Publishers/AirControl
+python aircontrol_simulator.py --ambiente externo --equipamentos 01 02
 
 # Comandos de teste
 mosquitto_pub -h 131.255.82.115 -t "hana/externo/aircontrol/01/power" -m "ON"
@@ -519,9 +526,9 @@ AT+CGPADDR     # Verificar IP
 
 ### 📖 Documentação dos Simuladores
 
-- [SmartDoor Simulator](Publishers/SmartDoor/README.md)
-- [SenseClima Simulator](Publishers/SenseClima/README.md)
-- [AirControl Simulator](Publishers/AirControl/README.md)
+- [SmartDoor Simulator](https://github.com/daviiixxy/base/tree/dev/Software/Testing/Publishers/SmartDoor)
+- [SenseClima Simulator](https://github.com/daviiixxy/base/tree/dev/Software/Testing/Publishers/SenseClima)
+- [AirControl Simulator](https://github.com/daviiixxy/base/tree/dev/Software/Testing/Publishers/AirControl)
 
 ---
 

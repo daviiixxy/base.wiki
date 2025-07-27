@@ -65,7 +65,7 @@ O **CoreHub** é um sistema central de automação inteligente baseado no **iMCP
 
 - **[🏗️ Arquitetura](Architecture)** - Visão geral da arquitetura do sistema
 - **[🔄 Fluxogramas](Flowcharts)** - Diagramas de fluxo e estados
-- **[⚙️ Configuração](Configuration)** - Guia de configuração detalhado
+- **[⚙️ Configuração](Hardware-Setup)** - Guia de configuração detalhado
 - **[🚀 Guia de Uso](Usage-Guide)** - Como usar, build, run e testar com simuladores 
 
 ### 📋 Especificações Técnicas

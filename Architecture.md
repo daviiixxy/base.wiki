@@ -7,13 +7,13 @@
 
 ## 📋 Índice
 
-1. [Visão Geral](#visão-geral)
-2. [Camadas da Arquitetura](#camadas-da-arquitetura)
-3. [Componentes Principais](#componentes-principais)
-4. [Fluxo de Dados](#fluxo-de-dados)
-5. [Comunicação MQTT](#comunicação-mqtt)
-6. [Sistema de Estados](#sistema-de-estados)
-7. [Segurança e Confiabilidade](#segurança-e-confiabilidade)
+1. [Visão Geral](#-visão-geral)
+2. [Camadas da Arquitetura](#-camadas-da-arquitetura)
+3. [Componentes Principais](#-componentes-principais)
+4. [Fluxo de Dados](#-fluxo-de-dados)
+5. [Comunicação MQTT](#-comunicação-mqtt)
+6. [Sistema de Estados](#-sistema-de-estados)
+7. [Segurança e Confiabilidade](#-segurança-e-confiabilidade)
 
 ---
 
